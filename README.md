@@ -13,10 +13,10 @@ This is a simple CRUD (Create, Read, Update, Delete) application built with **AS
 ---
 
 Technologies Used
-- ASP.NET Core 8.0 (or your version)
+- ASP.NET Core 8.0
 - Entity Framework Core
 - MySQL Database
-- Visual Studio / VS Code
+- Visual Studio 
 
 ---
 
